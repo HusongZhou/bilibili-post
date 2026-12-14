@@ -76,7 +76,7 @@ python -X utf8 scripts/bili_brief.py "<视频文件夹>/<标题>_cut.mp4" --cut
 交付前按阶段运行一条只读检查。修复本轮问题并复查。老稿既存差异单独说明，不迁移目录、不恢复删文。程序不判断事实、章节语义或画面质量，须对照原片和审查报告核对文案，并实际看图。
 
 ```powershell
-python -X utf8 scripts/bili_cover.py "<视频文件夹>" --check-package --stage candidate
+python -X utf8 scripts/bili_cover.py "<视频文件夹>" --check-package --stage candidates
 python -X utf8 scripts/bili_cover.py "<视频文件夹>" --check-package --stage final
 ```
 
